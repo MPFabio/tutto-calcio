@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T18:02:03+00:00",
+ "maj": "2026-12-26T19:26:09+00:00",
  "matchs": {
   "2027-01-02T14:00Z": {
    "domicile": "Fiorentina",
@@ -152,7 +152,7 @@
   },
   "iptvx (tous pays)": {
    "ok": true,
-   "programmes": 241320,
+   "programmes": 241466,
    "jusqu_au": "2026-12-28T05:59:00+00:00",
    "trouves": 0
   }
