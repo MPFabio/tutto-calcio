@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T01:38:15+00:00",
+ "maj": "2026-12-27T07:45:13+00:00",
  "matchs": {
   "2027-01-03T11:30Z": {
    "domicile": "Inter",
@@ -68,8 +68,8 @@
  "sources": {
   "FR1": {
    "ok": true,
-   "programmes": 46242,
-   "jusqu_au": "2026-12-30T03:47:00+00:00",
+   "programmes": 45218,
+   "jusqu_au": "2026-12-31T03:53:00+00:00",
    "trouves": 0
   },
   "IT1": {
@@ -80,8 +80,8 @@
   },
   "DE1": {
    "ok": true,
-   "programmes": 25850,
-   "jusqu_au": "2026-12-30T23:35:00+00:00",
+   "programmes": 21932,
+   "jusqu_au": "2026-12-31T05:55:00+00:00",
    "trouves": 0
   },
   "CH1": {
@@ -116,8 +116,8 @@
   },
   "DK1": {
    "ok": true,
-   "programmes": 12891,
-   "jusqu_au": "2026-12-30T04:58:00+00:00",
+   "programmes": 12988,
+   "jusqu_au": "2026-12-31T04:58:00+00:00",
    "trouves": 0
   },
   "NO1": {
@@ -128,8 +128,8 @@
   },
   "SE1": {
    "ok": true,
-   "programmes": 12915,
-   "jusqu_au": "2026-12-30T05:59:00+00:00",
+   "programmes": 13060,
+   "jusqu_au": "2026-12-31T05:58:00+00:00",
    "trouves": 0
   },
   "RO1": {
@@ -140,8 +140,8 @@
   },
   "RO2": {
    "ok": true,
-   "programmes": 16253,
-   "jusqu_au": "2026-12-29T21:50:00+00:00",
+   "programmes": 16371,
+   "jusqu_au": "2026-12-30T21:50:00+00:00",
    "trouves": 0
   },
   "viva-russia.ru": {
