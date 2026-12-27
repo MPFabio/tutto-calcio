@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T07:45:13+00:00",
+ "maj": "2026-12-27T11:49:54+00:00",
  "matchs": {
   "2027-01-02T14:00Z": {
    "domicile": "Fiorentina",
@@ -98,8 +98,8 @@
   },
   "NL1": {
    "ok": true,
-   "programmes": 22137,
-   "jusqu_au": "2026-12-30T02:00:00+00:00",
+   "programmes": 22446,
+   "jusqu_au": "2026-12-31T02:00:00+00:00",
    "trouves": 0
   },
   "PT1": {
@@ -152,7 +152,7 @@
   },
   "iptvx (tous pays)": {
    "ok": true,
-   "programmes": 241466,
+   "programmes": 120516,
    "jusqu_au": "2026-12-28T05:59:00+00:00",
    "trouves": 0
   }
