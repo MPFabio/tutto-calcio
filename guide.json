@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T19:26:09+00:00",
+ "maj": "2026-12-27T01:38:15+00:00",
  "matchs": {
   "2027-01-03T11:30Z": {
    "domicile": "Inter",
@@ -42,6 +42,27 @@
     "Espagne": "DAZN",
     "Portugal": "Sport TV"
    }
+  },
+  "2027-01-10T19:45Z": {
+   "domicile": "Inter",
+   "exterieur": "Juventus",
+   "competition": "Serie A",
+   "pays": {},
+   "habituel": {
+    "France": "DAZN",
+    "Italie": "DAZN, Sky (alcune partite)",
+    "Russie": "Match TV",
+    "Norvège": "VG+",
+    "Danemark": "TV 2 Sport",
+    "Suède": "TV4",
+    "Suisse": "DAZN, Sky Sport",
+    "Roumanie": "Digi Sport, Prima Sport",
+    "Pays-Bas": "Ziggo Sport",
+    "Pologne": "Eleven Sports",
+    "Allemagne": "DAZN",
+    "Espagne": "DAZN",
+    "Portugal": "Sport TV"
+   }
   }
  },
  "sources": {
@@ -53,8 +74,8 @@
   },
   "IT1": {
    "ok": true,
-   "programmes": 20777,
-   "jusqu_au": "2026-12-29T22:05:00+00:00",
+   "programmes": 20571,
+   "jusqu_au": "2026-12-30T04:40:00+00:00",
    "trouves": 0
   },
   "DE1": {
@@ -65,14 +86,14 @@
   },
   "CH1": {
    "ok": true,
-   "programmes": 82340,
-   "jusqu_au": "2026-12-29T04:00:00+00:00",
+   "programmes": 82707,
+   "jusqu_au": "2026-12-30T04:00:00+00:00",
    "trouves": 0
   },
   "ES1": {
    "ok": true,
-   "programmes": 21913,
-   "jusqu_au": "2026-12-28T23:59:00+00:00",
+   "programmes": 21670,
+   "jusqu_au": "2026-12-29T23:58:00+00:00",
    "trouves": 0
   },
   "NL1": {
@@ -83,8 +104,8 @@
   },
   "PT1": {
    "ok": true,
-   "programmes": 21025,
-   "jusqu_au": "2026-12-28T23:59:00+00:00",
+   "programmes": 21053,
+   "jusqu_au": "2026-12-30T05:30:00+00:00",
    "trouves": 0
   },
   "PL1": {
@@ -113,8 +134,8 @@
   },
   "RO1": {
    "ok": true,
-   "programmes": 44386,
-   "jusqu_au": "2026-12-29T04:59:00+00:00",
+   "programmes": 44897,
+   "jusqu_au": "2026-12-30T04:59:00+00:00",
    "trouves": 0
   },
   "RO2": {
