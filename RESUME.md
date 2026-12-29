@@ -36,4 +36,4 @@ Diffuseur habituel, non confirmé : France (DAZN) ; Italie (DAZN, Sky (alcune pa
 | RO1 | ok | 2027-01-01 |
 | RO2 | ok | 2027-01-01 |
 | viva-russia.ru | ok | 2027-01-03 |
-| iptvx (tous pays) | ok | 2026-12-30 |
+| iptvx (tous pays) | ok | 2026-12-31 |
