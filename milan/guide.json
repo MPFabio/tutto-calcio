@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T00:12:45+00:00",
+ "maj": "2026-12-29T06:18:52+00:00",
  "matchs": {
   "2027-01-02T19:45Z": {
    "domicile": "Monza",
@@ -68,8 +68,8 @@
  "sources": {
   "FR1": {
    "ok": true,
-   "programmes": 44869,
-   "jusqu_au": "2027-01-01T03:55:00+00:00",
+   "programmes": 48984,
+   "jusqu_au": "2027-01-02T03:47:00+00:00",
    "trouves": 0
   },
   "IT1": {
@@ -80,8 +80,8 @@
   },
   "DE1": {
    "ok": true,
-   "programmes": 26373,
-   "jusqu_au": "2027-01-01T23:30:00+00:00",
+   "programmes": 21992,
+   "jusqu_au": "2027-01-02T23:35:00+00:00",
    "trouves": 0
   },
   "CH1": {
@@ -98,8 +98,8 @@
   },
   "NL1": {
    "ok": true,
-   "programmes": 22483,
-   "jusqu_au": "2027-01-01T02:00:00+00:00",
+   "programmes": 22428,
+   "jusqu_au": "2027-01-02T03:03:00+00:00",
    "trouves": 0
   },
   "PT1": {
@@ -116,8 +116,8 @@
   },
   "DK1": {
    "ok": true,
-   "programmes": 12999,
-   "jusqu_au": "2027-01-01T04:58:00+00:00",
+   "programmes": 12972,
+   "jusqu_au": "2027-01-02T04:55:00+00:00",
    "trouves": 0
   },
   "NO1": {
@@ -128,8 +128,8 @@
   },
   "SE1": {
    "ok": true,
-   "programmes": 12993,
-   "jusqu_au": "2027-01-01T05:58:00+00:00",
+   "programmes": 12862,
+   "jusqu_au": "2027-01-02T05:57:00+00:00",
    "trouves": 0
   },
   "RO1": {
@@ -140,8 +140,8 @@
   },
   "RO2": {
    "ok": true,
-   "programmes": 16407,
-   "jusqu_au": "2026-12-31T21:55:00+00:00",
+   "programmes": 16293,
+   "jusqu_au": "2027-01-01T21:55:00+00:00",
    "trouves": 0
   },
   "viva-russia.ru": {
