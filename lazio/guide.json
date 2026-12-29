@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T20:27:47+00:00",
+ "maj": "2026-12-29T00:12:45+00:00",
  "matchs": {
   "2027-01-02T14:00Z": {
    "domicile": "Fiorentina",
@@ -74,8 +74,8 @@
   },
   "IT1": {
    "ok": true,
-   "programmes": 20671,
-   "jusqu_au": "2026-12-31T04:45:00+00:00",
+   "programmes": 20702,
+   "jusqu_au": "2027-01-01T21:00:00+00:00",
    "trouves": 0
   },
   "DE1": {
@@ -86,14 +86,14 @@
   },
   "CH1": {
    "ok": true,
-   "programmes": 83860,
-   "jusqu_au": "2026-12-31T04:00:00+00:00",
+   "programmes": 83841,
+   "jusqu_au": "2027-01-01T04:00:00+00:00",
    "trouves": 0
   },
   "ES1": {
    "ok": true,
-   "programmes": 21382,
-   "jusqu_au": "2026-12-30T23:59:00+00:00",
+   "programmes": 20839,
+   "jusqu_au": "2026-12-31T23:55:00+00:00",
    "trouves": 0
   },
   "NL1": {
@@ -104,8 +104,8 @@
   },
   "PT1": {
    "ok": true,
-   "programmes": 20981,
-   "jusqu_au": "2026-12-31T00:00:00+00:00",
+   "programmes": 20861,
+   "jusqu_au": "2027-01-01T00:00:00+00:00",
    "trouves": 0
   },
   "PL1": {
@@ -134,8 +134,8 @@
   },
   "RO1": {
    "ok": true,
-   "programmes": 45528,
-   "jusqu_au": "2026-12-31T04:59:00+00:00",
+   "programmes": 45211,
+   "jusqu_au": "2027-01-01T04:59:00+00:00",
    "trouves": 0
   },
   "RO2": {
