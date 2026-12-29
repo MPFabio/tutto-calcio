@@ -18,6 +18,12 @@ Pas encore dans les grilles.
 
 Diffuseur habituel, non confirmé : France (DAZN) ; Italie (DAZN, Sky (alcune partite)) ; Russie (Match TV) ; Norvège (VG+) ; Danemark (TV 2 Sport) ; Suède (TV4) ; Suisse (DAZN, Sky Sport) ; Roumanie (Digi Sport, Prima Sport) ; Pays-Bas (Ziggo Sport) ; Pologne (Eleven Sports) ; Allemagne (DAZN) ; Espagne (DAZN) ; Portugal (Sport TV)
 
+## Milan – Monza (2027-01-13T20:00Z)
+
+Pas encore dans les grilles.
+
+Diffuseur habituel, non confirmé : France (DAZN) ; Italie (Mediaset) ; Suisse (DAZN) ; Allemagne (DAZN)
+
 ## Grilles
 
 | Grille | État | Jusqu'au |
