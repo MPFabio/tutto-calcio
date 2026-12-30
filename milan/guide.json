@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T21:50:54+00:00",
+ "maj": "2026-12-30T04:02:28+00:00",
  "matchs": {
   "2027-01-02T19:45Z": {
    "domicile": "Monza",
@@ -14,6 +14,15 @@
       "titre": "Liga włoska - mecz: AC Monza - AC Milan",
       "source": "PL1"
      }
+    ],
+    "Roumanie": [
+     {
+      "chaine": "Prima Sport 2",
+      "direct": true,
+      "debut": "2027-01-02T19:45:00+00:00",
+      "titre": "SERIE A",
+      "source": "RO2"
+     }
     ]
    },
    "habituel": {
@@ -24,7 +33,6 @@
     "Danemark": "TV 2 Sport",
     "Suède": "TV4",
     "Suisse": "DAZN, Sky Sport",
-    "Roumanie": "Digi Sport, Prima Sport",
     "Pays-Bas": "Ziggo Sport",
     "Allemagne": "DAZN",
     "Espagne": "DAZN",
@@ -95,8 +103,8 @@
   },
   "IT1": {
    "ok": true,
-   "programmes": 20702,
-   "jusqu_au": "2027-01-01T21:00:00+00:00",
+   "programmes": 20539,
+   "jusqu_au": "2027-01-02T04:45:00+00:00",
    "trouves": 0
   },
   "DE1": {
@@ -107,14 +115,14 @@
   },
   "CH1": {
    "ok": true,
-   "programmes": 83841,
-   "jusqu_au": "2027-01-01T04:00:00+00:00",
+   "programmes": 83087,
+   "jusqu_au": "2027-01-02T04:00:00+00:00",
    "trouves": 0
   },
   "ES1": {
    "ok": true,
-   "programmes": 20839,
-   "jusqu_au": "2026-12-31T23:55:00+00:00",
+   "programmes": 21097,
+   "jusqu_au": "2027-01-01T23:59:00+00:00",
    "trouves": 0
   },
   "NL1": {
@@ -125,8 +133,8 @@
   },
   "PT1": {
    "ok": true,
-   "programmes": 20861,
-   "jusqu_au": "2027-01-01T00:00:00+00:00",
+   "programmes": 20586,
+   "jusqu_au": "2027-01-02T00:00:00+00:00",
    "trouves": 0
   },
   "PL1": {
@@ -155,15 +163,15 @@
   },
   "RO1": {
    "ok": true,
-   "programmes": 45211,
-   "jusqu_au": "2027-01-01T04:59:00+00:00",
+   "programmes": 42365,
+   "jusqu_au": "2027-01-02T04:59:00+00:00",
    "trouves": 0
   },
   "RO2": {
    "ok": true,
-   "programmes": 16293,
-   "jusqu_au": "2027-01-01T21:55:00+00:00",
-   "trouves": 0
+   "programmes": 16032,
+   "jusqu_au": "2027-01-02T21:55:00+00:00",
+   "trouves": 3
   },
   "viva-russia.ru": {
    "ok": true,
