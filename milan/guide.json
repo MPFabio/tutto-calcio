@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T12:52:41+00:00",
+ "maj": "2026-12-30T19:00:05+00:00",
  "matchs": {
   "2027-01-02T19:45Z": {
    "domicile": "Monza",
@@ -20,6 +20,20 @@
       "chaine": "Eleven Sports 1",
       "direct": true,
       "debut": "2027-01-02T19:40:00+00:00",
+      "titre": "Liga włoska - mecz: AC Monza - AC Milan",
+      "source": "PL1"
+     },
+     {
+      "chaine": "Eleven Sports 4",
+      "direct": false,
+      "debut": "2027-01-03T07:00:00+00:00",
+      "titre": "Liga włoska - mecz: AC Monza - AC Milan",
+      "source": "PL1"
+     },
+     {
+      "chaine": "Eleven Sports 3",
+      "direct": false,
+      "debut": "2027-01-04T05:00:00+00:00",
       "titre": "Liga włoska - mecz: AC Monza - AC Milan",
       "source": "PL1"
      }
@@ -154,8 +168,8 @@
   },
   "DE1": {
    "ok": true,
-   "programmes": 21490,
-   "jusqu_au": "2027-01-03T05:42:00+00:00",
+   "programmes": 25981,
+   "jusqu_au": "2027-01-03T21:30:00+00:00",
    "trouves": 0
   },
   "CH1": {
@@ -184,21 +198,21 @@
   },
   "PL1": {
    "ok": true,
-   "programmes": 106602,
-   "jusqu_au": "2027-01-03T05:59:00+00:00",
-   "trouves": 7
+   "programmes": 106137,
+   "jusqu_au": "2027-01-04T05:59:00+00:00",
+   "trouves": 15
   },
   "DK1": {
    "ok": true,
-   "programmes": 12860,
+   "programmes": 12898,
    "jusqu_au": "2027-01-03T04:56:00+00:00",
    "trouves": 10
   },
   "NO1": {
    "ok": true,
-   "programmes": 13771,
-   "jusqu_au": "2027-01-01T23:55:00+00:00",
-   "trouves": 0
+   "programmes": 13679,
+   "jusqu_au": "2027-01-02T23:55:00+00:00",
+   "trouves": 2
   },
   "SE1": {
    "ok": true,
@@ -226,7 +240,7 @@
   },
   "iptvx (tous pays)": {
    "ok": true,
-   "programmes": 276370,
+   "programmes": 279301,
    "jusqu_au": "2027-01-01T06:29:00+00:00",
    "trouves": 0
   }

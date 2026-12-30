@@ -2,7 +2,7 @@
 
 ## Fiorentina – Lazio (2027-01-02T14:00Z)
 
-- **Danemark** : TV 2 Sport
+- **Danemark** : TV 2 Sport, TV 2 Sport Denmark
 - **Pays-Bas** : Ziggo Sport 2
 - **Pologne** : Eleven Sports 2
 - **Roumanie** : Prima Sport 1
@@ -33,9 +33,9 @@ Diffuseur habituel, non confirmé : France (DAZN) ; Italie (DAZN, Sky (alcune pa
 | ES1 | ok | 2027-01-01 |
 | NL1 | ok | 2027-01-03 |
 | PT1 | ok | 2027-01-02 |
-| PL1 | ok | 2027-01-03 |
+| PL1 | ok | 2027-01-04 |
 | DK1 | ok | 2027-01-03 |
-| NO1 | ok | 2027-01-01 |
+| NO1 | ok | 2027-01-02 |
 | SE1 | ok | 2027-01-03 |
 | RO1 | ok | 2027-01-02 |
 | RO2 | ok | 2027-01-02 |
