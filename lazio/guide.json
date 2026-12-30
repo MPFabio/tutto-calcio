@@ -1,11 +1,34 @@
 {
- "maj": "2026-12-30T04:02:28+00:00",
+ "maj": "2026-12-30T10:09:50+00:00",
  "matchs": {
   "2027-01-02T14:00Z": {
    "domicile": "Fiorentina",
    "exterieur": "Lazio",
    "competition": "Serie A",
    "pays": {
+    "Pays-Bas": [
+     {
+      "chaine": "Ziggo Sport 2",
+      "direct": true,
+      "debut": "2027-01-02T13:55:00+00:00",
+      "titre": "Serie A Fiorentina - Lazio",
+      "source": "NL1"
+     },
+     {
+      "chaine": "Ziggo Sport 1",
+      "direct": false,
+      "debut": "2027-01-02T15:00:00+00:00",
+      "titre": "Serie A Fiorentina - Lazio",
+      "source": "NL1"
+     },
+     {
+      "chaine": "Ziggo Sport 2",
+      "direct": false,
+      "debut": "2027-01-02T23:00:00+00:00",
+      "titre": "Serie A Fiorentina - Lazio",
+      "source": "NL1"
+     }
+    ],
     "Pologne": [
      {
       "chaine": "Eleven Sports 2",
@@ -20,6 +43,59 @@
       "debut": "2027-01-02T17:00:00+00:00",
       "titre": "Liga włoska - mecz: ACF Fiorentina - SS Lazio",
       "source": "PL1"
+     }
+    ],
+    "Danemark": [
+     {
+      "chaine": "TV 2 Sport",
+      "direct": true,
+      "debut": "2027-01-02T13:55:00+00:00",
+      "titre": "Serie A: Fiorentina-Lazio",
+      "source": "DK1"
+     },
+     {
+      "chaine": "TV 2 Sport",
+      "direct": false,
+      "debut": "2027-01-02T15:00:00+00:00",
+      "titre": "Serie A: Fiorentina-Lazio",
+      "source": "DK1"
+     },
+     {
+      "chaine": "TV 2 Sport X",
+      "direct": false,
+      "debut": "2027-01-02T21:40:00+00:00",
+      "titre": "Serie A: Fiorentina-Lazio",
+      "source": "DK1"
+     },
+     {
+      "chaine": "TV 2 Sport X",
+      "direct": false,
+      "debut": "2027-01-02T22:35:00+00:00",
+      "titre": "Serie A: Fiorentina-Lazio",
+      "source": "DK1"
+     },
+     {
+      "chaine": "TV 2 Sport",
+      "direct": false,
+      "debut": "2027-01-03T00:50:00+00:00",
+      "titre": "Serie A: Fiorentina-Lazio",
+      "source": "DK1"
+     },
+     {
+      "chaine": "TV 2 Sport",
+      "direct": false,
+      "debut": "2027-01-03T01:45:00+00:00",
+      "titre": "Serie A: Fiorentina-Lazio",
+      "source": "DK1"
+     }
+    ],
+    "Suède": [
+     {
+      "chaine": "TV4 Fotboll",
+      "direct": true,
+      "debut": "2027-01-02T13:50:00+00:00",
+      "titre": "Live: Fotboll: Italienska Serie A",
+      "source": "SE1"
      }
     ],
     "Roumanie": [
@@ -44,10 +120,7 @@
     "Italie": "DAZN, Sky (alcune partite)",
     "Russie": "Match TV",
     "Norvège": "VG+",
-    "Danemark": "TV 2 Sport",
-    "Suède": "TV4",
     "Suisse": "DAZN, Sky Sport",
-    "Pays-Bas": "Ziggo Sport",
     "Allemagne": "DAZN",
     "Espagne": "DAZN",
     "Portugal": "Sport TV"
@@ -99,8 +172,8 @@
  "sources": {
   "FR1": {
    "ok": true,
-   "programmes": 48984,
-   "jusqu_au": "2027-01-02T03:47:00+00:00",
+   "programmes": 49071,
+   "jusqu_au": "2027-01-03T03:57:00+00:00",
    "trouves": 0
   },
   "IT1": {
@@ -111,8 +184,8 @@
   },
   "DE1": {
    "ok": true,
-   "programmes": 26189,
-   "jusqu_au": "2027-01-02T23:35:00+00:00",
+   "programmes": 21490,
+   "jusqu_au": "2027-01-03T05:42:00+00:00",
    "trouves": 0
   },
   "CH1": {
@@ -129,9 +202,9 @@
   },
   "NL1": {
    "ok": true,
-   "programmes": 22428,
-   "jusqu_au": "2027-01-02T03:03:00+00:00",
-   "trouves": 0
+   "programmes": 22308,
+   "jusqu_au": "2027-01-03T03:02:00+00:00",
+   "trouves": 4
   },
   "PT1": {
    "ok": true,
@@ -147,9 +220,9 @@
   },
   "DK1": {
    "ok": true,
-   "programmes": 12972,
-   "jusqu_au": "2027-01-02T04:55:00+00:00",
-   "trouves": 0
+   "programmes": 12860,
+   "jusqu_au": "2027-01-03T04:56:00+00:00",
+   "trouves": 10
   },
   "NO1": {
    "ok": true,
@@ -159,9 +232,9 @@
   },
   "SE1": {
    "ok": true,
-   "programmes": 12862,
-   "jusqu_au": "2027-01-02T05:57:00+00:00",
-   "trouves": 0
+   "programmes": 12796,
+   "jusqu_au": "2027-01-03T05:55:00+00:00",
+   "trouves": 2
   },
   "RO1": {
    "ok": true,
@@ -178,13 +251,13 @@
   "viva-russia.ru": {
    "ok": true,
    "programmes": 222,
-   "jusqu_au": "2027-01-03T20:00:00+00:00",
+   "jusqu_au": "2027-01-10T20:00:00+00:00",
    "trouves": 0
   },
   "iptvx (tous pays)": {
    "ok": true,
-   "programmes": 285214,
-   "jusqu_au": "2026-12-31T06:29:00+00:00",
+   "programmes": 276370,
+   "jusqu_au": "2027-01-01T06:29:00+00:00",
    "trouves": 0
   }
  }

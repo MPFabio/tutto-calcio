@@ -2,10 +2,13 @@
 
 ## Monza – Milan (2027-01-02T19:45Z)
 
+- **Danemark** : TV 2 Sport X
+- **Pays-Bas** : Ziggo Sport 2
 - **Pologne** : Eleven Sports 1
 - **Roumanie** : Prima Sport 2
+- **Suède** : TV4 Fotboll
 
-Diffuseur habituel, non confirmé : France (DAZN) ; Italie (DAZN, Sky (alcune partite)) ; Russie (Match TV) ; Norvège (VG+) ; Danemark (TV 2 Sport) ; Suède (TV4) ; Suisse (DAZN, Sky Sport) ; Pays-Bas (Ziggo Sport) ; Allemagne (DAZN) ; Espagne (DAZN) ; Portugal (Sport TV)
+Diffuseur habituel, non confirmé : France (DAZN) ; Italie (DAZN, Sky (alcune partite)) ; Russie (Match TV) ; Norvège (VG+) ; Suisse (DAZN, Sky Sport) ; Allemagne (DAZN) ; Espagne (DAZN) ; Portugal (Sport TV)
 
 ## Milan – Fiorentina (2027-01-05T19:45Z)
 
@@ -29,18 +32,18 @@ Diffuseur habituel, non confirmé : France (DAZN) ; Italie (Mediaset) ; Suisse (
 
 | Grille | État | Jusqu'au |
 |---|---|---|
-| FR1 | ok | 2027-01-02 |
+| FR1 | ok | 2027-01-03 |
 | IT1 | ok | 2027-01-02 |
-| DE1 | ok | 2027-01-02 |
+| DE1 | ok | 2027-01-03 |
 | CH1 | ok | 2027-01-02 |
 | ES1 | ok | 2027-01-01 |
-| NL1 | ok | 2027-01-02 |
+| NL1 | ok | 2027-01-03 |
 | PT1 | ok | 2027-01-02 |
 | PL1 | ok | 2027-01-03 |
-| DK1 | ok | 2027-01-02 |
+| DK1 | ok | 2027-01-03 |
 | NO1 | ok | 2027-01-01 |
-| SE1 | ok | 2027-01-02 |
+| SE1 | ok | 2027-01-03 |
 | RO1 | ok | 2027-01-02 |
 | RO2 | ok | 2027-01-02 |
-| viva-russia.ru | ok | 2027-01-03 |
-| iptvx (tous pays) | ok | 2026-12-31 |
+| viva-russia.ru | ok | 2027-01-10 |
+| iptvx (tous pays) | ok | 2027-01-01 |
