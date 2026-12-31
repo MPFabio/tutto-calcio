@@ -3,12 +3,14 @@
 ## Fiorentina – Lazio (2027-01-02T14:00Z)
 
 - **Danemark** : TV 2 Sport, TV 2 Sport Denmark
+- **Italie** : DAZN 1
 - **Pays-Bas** : Ziggo Sport 2
 - **Pologne** : Eleven Sports 2
+- **Portugal** : SPORT TV1
 - **Roumanie** : Prima Sport 1
 - **Suède** : TV4 Fotboll
 
-Diffuseur habituel, non confirmé : France (DAZN) ; Italie (DAZN, Sky (alcune partite)) ; Russie (Match TV) ; Norvège (VG+) ; Suisse (DAZN, Sky Sport) ; Allemagne (DAZN) ; Espagne (DAZN) ; Portugal (Sport TV)
+Diffuseur habituel, non confirmé : France (DAZN) ; Russie (Match TV) ; Norvège (VG+) ; Suisse (DAZN, Sky Sport) ; Allemagne (DAZN) ; Espagne (DAZN)
 
 ## Lazio – Inter (2027-01-06T19:45Z)
 
@@ -27,17 +29,17 @@ Diffuseur habituel, non confirmé : France (DAZN) ; Italie (DAZN, Sky (alcune pa
 | Grille | État | Jusqu'au |
 |---|---|---|
 | FR1 | ok | 2027-01-03 |
-| IT1 | ok | 2027-01-02 |
+| IT1 | ok | 2027-01-03 |
 | DE1 | ok | 2027-01-03 |
-| CH1 | ok | 2027-01-02 |
-| ES1 | ok | 2027-01-01 |
+| CH1 | ok | 2027-01-03 |
+| ES1 | ok | 2027-01-02 |
 | NL1 | ok | 2027-01-03 |
-| PT1 | ok | 2027-01-02 |
+| PT1 | ok | 2027-01-03 |
 | PL1 | ok | 2027-01-04 |
 | DK1 | ok | 2027-01-03 |
 | NO1 | ok | 2027-01-02 |
 | SE1 | ok | 2027-01-03 |
-| RO1 | ok | 2027-01-02 |
-| RO2 | ok | 2027-01-02 |
+| RO1 | ok | 2027-01-03 |
+| RO2 | ok | 2027-01-03 |
 | viva-russia.ru | ok | 2027-01-10 |
 | iptvx (tous pays) | ok | 2027-01-01 |

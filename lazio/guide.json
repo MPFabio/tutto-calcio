@@ -1,11 +1,20 @@
 {
- "maj": "2026-12-30T21:26:43+00:00",
+ "maj": "2026-12-31T03:31:18+00:00",
  "matchs": {
   "2027-01-02T14:00Z": {
    "domicile": "Fiorentina",
    "exterieur": "Lazio",
    "competition": "Serie A",
    "pays": {
+    "Italie": [
+     {
+      "chaine": "DAZN 1",
+      "direct": true,
+      "debut": "2027-01-02T14:00:00+00:00",
+      "titre": "Fiorentina - Lazio",
+      "source": "IT1"
+     }
+    ],
     "Pays-Bas": [
      {
       "chaine": "Ziggo Sport 2",
@@ -27,6 +36,50 @@
       "debut": "2027-01-02T23:00:00+00:00",
       "titre": "Serie A Fiorentina - Lazio",
       "source": "NL1"
+     }
+    ],
+    "Portugal": [
+     {
+      "chaine": "SPORT TV1",
+      "direct": true,
+      "debut": "2027-01-02T13:49:00+00:00",
+      "titre": "Serie A - Fiorentina x Lazio (Direto)",
+      "source": "PT1"
+     },
+     {
+      "chaine": "SPORT TV+",
+      "direct": false,
+      "debut": "2027-01-02T16:28:00+00:00",
+      "titre": "Serie A - Fiorentina x Lazio",
+      "source": "PT1"
+     },
+     {
+      "chaine": "SPORT TV2",
+      "direct": false,
+      "debut": "2027-01-02T17:59:00+00:00",
+      "titre": "Serie A - Fiorentina x Lazio",
+      "source": "PT1"
+     },
+     {
+      "chaine": "SPORT TV+",
+      "direct": false,
+      "debut": "2027-01-02T18:13:00+00:00",
+      "titre": "Serie A - Fiorentina x Lazio",
+      "source": "PT1"
+     },
+     {
+      "chaine": "SPORT TV1",
+      "direct": false,
+      "debut": "2027-01-02T18:59:00+00:00",
+      "titre": "Serie A - Fiorentina x Lazio",
+      "source": "PT1"
+     },
+     {
+      "chaine": "SPORT TV2",
+      "direct": false,
+      "debut": "2027-01-02T23:00:00+00:00",
+      "titre": "Serie A - Fiorentina x Lazio",
+      "source": "PT1"
      }
     ],
     "Pologne": [
@@ -117,27 +170,39 @@
       "chaine": "Prima Sport 1",
       "direct": true,
       "debut": "2027-01-02T14:00:00+00:00",
-      "titre": "SERIE A",
-      "source": "RO2"
+      "titre": "Fiorentina – Lazio",
+      "source": "RO1"
+     },
+     {
+      "chaine": "Digi Sport 1",
+      "direct": false,
+      "debut": "2027-01-02T15:00:00+00:00",
+      "titre": "LIVE Serie A: Fiorentina-Lazio Etapa 17",
+      "source": "RO1"
      },
      {
       "chaine": "Prima Sport 2",
       "direct": false,
       "debut": "2027-01-02T21:45:00+00:00",
-      "titre": "SERIE A",
-      "source": "RO2"
+      "titre": "Fiorentina – Lazio",
+      "source": "RO1"
+     },
+     {
+      "chaine": "Digi Sport 1",
+      "direct": false,
+      "debut": "2027-01-02T23:00:00+00:00",
+      "titre": "Serie A: Fiorentina-Lazio Etapa 17",
+      "source": "RO1"
      }
     ]
    },
    "habituel": {
     "France": "DAZN",
-    "Italie": "DAZN, Sky (alcune partite)",
     "Russie": "Match TV",
     "Norvège": "VG+",
     "Suisse": "DAZN, Sky Sport",
     "Allemagne": "DAZN",
-    "Espagne": "DAZN",
-    "Portugal": "Sport TV"
+    "Espagne": "DAZN"
    }
   },
   "2027-01-06T19:45Z": {
@@ -192,9 +257,9 @@
   },
   "IT1": {
    "ok": true,
-   "programmes": 20539,
-   "jusqu_au": "2027-01-02T04:45:00+00:00",
-   "trouves": 0
+   "programmes": 20746,
+   "jusqu_au": "2027-01-03T22:00:00+00:00",
+   "trouves": 7
   },
   "DE1": {
    "ok": true,
@@ -204,14 +269,14 @@
   },
   "CH1": {
    "ok": true,
-   "programmes": 83087,
-   "jusqu_au": "2027-01-02T04:00:00+00:00",
-   "trouves": 0
+   "programmes": 82434,
+   "jusqu_au": "2027-01-03T04:00:00+00:00",
+   "trouves": 1
   },
   "ES1": {
    "ok": true,
-   "programmes": 21097,
-   "jusqu_au": "2027-01-01T23:59:00+00:00",
+   "programmes": 21150,
+   "jusqu_au": "2027-01-02T23:59:00+00:00",
    "trouves": 0
   },
   "NL1": {
@@ -222,9 +287,9 @@
   },
   "PT1": {
    "ok": true,
-   "programmes": 20586,
-   "jusqu_au": "2027-01-02T00:00:00+00:00",
-   "trouves": 0
+   "programmes": 20043,
+   "jusqu_au": "2027-01-03T00:00:00+00:00",
+   "trouves": 8
   },
   "PL1": {
    "ok": true,
@@ -252,15 +317,15 @@
   },
   "RO1": {
    "ok": true,
-   "programmes": 42365,
-   "jusqu_au": "2027-01-02T04:59:00+00:00",
-   "trouves": 0
+   "programmes": 40013,
+   "jusqu_au": "2027-01-03T04:59:00+00:00",
+   "trouves": 12
   },
   "RO2": {
    "ok": true,
-   "programmes": 16032,
-   "jusqu_au": "2027-01-02T21:55:00+00:00",
-   "trouves": 3
+   "programmes": 15812,
+   "jusqu_au": "2027-01-03T21:55:00+00:00",
+   "trouves": 6
   },
   "viva-russia.ru": {
    "ok": true,
