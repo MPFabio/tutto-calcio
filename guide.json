@@ -1,11 +1,29 @@
 {
- "maj": "2026-12-31T21:24:48+00:00",
+ "maj": "2027-01-01T03:38:21+00:00",
  "matchs": {
   "2027-01-03T11:30Z": {
    "domicile": "Inter",
    "exterieur": "Sassuolo",
    "competition": "Serie A",
    "pays": {
+    "Italie": [
+     {
+      "chaine": "DAZN 1",
+      "direct": true,
+      "debut": "2027-01-03T11:30:00+00:00",
+      "titre": "Inter - Sassuolo",
+      "source": "IT1"
+     }
+    ],
+    "Suisse": [
+     {
+      "chaine": "SI Solocalcio",
+      "direct": false,
+      "debut": "2027-01-03T12:00:00+00:00",
+      "titre": "Serie A: Inter - Sassuolo",
+      "source": "CH1"
+     }
+    ],
     "Pays-Bas": [
      {
       "chaine": "Ziggo Sport 1",
@@ -13,6 +31,57 @@
       "debut": "2027-01-03T11:25:00+00:00",
       "titre": "Serie A Internazionale - Sassuolo",
       "source": "NL1"
+     }
+    ],
+    "Portugal": [
+     {
+      "chaine": "SPORT TV1",
+      "direct": true,
+      "debut": "2027-01-03T11:24:00+00:00",
+      "titre": "Serie A - Inter Milão x Sassuolo (Direto)",
+      "source": "PT1"
+     },
+     {
+      "chaine": "SPORT TV+",
+      "direct": false,
+      "debut": "2027-01-03T14:30:00+00:00",
+      "titre": "Serie A - Inter Milão x Sassuolo",
+      "source": "PT1"
+     },
+     {
+      "chaine": "SPORT TV2",
+      "direct": false,
+      "debut": "2027-01-03T15:59:00+00:00",
+      "titre": "Serie A - Inter Milão x Sassuolo",
+      "source": "PT1"
+     },
+     {
+      "chaine": "SPORT TV2",
+      "direct": false,
+      "debut": "2027-01-03T18:58:00+00:00",
+      "titre": "Serie A - Inter Milão x Sassuolo",
+      "source": "PT1"
+     },
+     {
+      "chaine": "SPORT TV+",
+      "direct": false,
+      "debut": "2027-01-03T20:58:00+00:00",
+      "titre": "Serie A - Inter Milão x Sassuolo",
+      "source": "PT1"
+     },
+     {
+      "chaine": "SPORT TV1",
+      "direct": false,
+      "debut": "2027-01-03T23:23:00+00:00",
+      "titre": "Serie A - Inter Milão x Sassuolo",
+      "source": "PT1"
+     },
+     {
+      "chaine": "SPORT TV+",
+      "direct": false,
+      "debut": "2027-01-03T23:29:00+00:00",
+      "titre": "Serie A - Inter Milão x Sassuolo",
+      "source": "PT1"
      }
     ],
     "Pologne": [
@@ -59,6 +128,41 @@
       "chaine": "Prima Sport 1",
       "direct": true,
       "debut": "2027-01-03T11:30:00+00:00",
+      "titre": "Inter – Sassuolo",
+      "source": "RO1"
+     },
+     {
+      "chaine": "Digi Sport 1",
+      "direct": false,
+      "debut": "2027-01-03T12:30:00+00:00",
+      "titre": "LIVE Serie A: Inter-Sassuolo Etapa 17",
+      "source": "RO1"
+     },
+     {
+      "chaine": "Digi Sport 4",
+      "direct": false,
+      "debut": "2027-01-03T21:45:00+00:00",
+      "titre": "Serie A: Inter-Sassuolo Etapa 17",
+      "source": "RO1"
+     },
+     {
+      "chaine": "Prima Sport 1",
+      "direct": false,
+      "debut": "2027-01-03T23:45:00+00:00",
+      "titre": "Inter – Sassuolo",
+      "source": "RO1"
+     },
+     {
+      "chaine": "Prima Sport 2",
+      "direct": false,
+      "debut": "2027-01-04T11:30:00+00:00",
+      "titre": "SERIE A",
+      "source": "RO2"
+     },
+     {
+      "chaine": "Prima Sport 2",
+      "direct": false,
+      "debut": "2027-01-04T21:45:00+00:00",
       "titre": "SERIE A",
       "source": "RO2"
      }
@@ -66,14 +170,12 @@
    },
    "habituel": {
     "France": "DAZN",
-    "Italie": "DAZN, Sky (alcune partite)",
     "Russie": "Match TV",
     "Norvège": "VG+",
     "Danemark": "TV 2 Sport",
     "Suisse": "DAZN, Sky Sport",
     "Allemagne": "DAZN",
-    "Espagne": "DAZN",
-    "Portugal": "Sport TV"
+    "Espagne": "DAZN"
    }
   },
   "2027-01-06T19:45Z": {
@@ -149,9 +251,9 @@
   },
   "IT1": {
    "ok": true,
-   "programmes": 20746,
-   "jusqu_au": "2027-01-03T22:00:00+00:00",
-   "trouves": 7
+   "programmes": 20710,
+   "jusqu_au": "2027-01-04T22:55:00+00:00",
+   "trouves": 19
   },
   "DE1": {
    "ok": true,
@@ -161,15 +263,15 @@
   },
   "CH1": {
    "ok": true,
-   "programmes": 82434,
-   "jusqu_au": "2027-01-03T04:00:00+00:00",
-   "trouves": 1
+   "programmes": 82121,
+   "jusqu_au": "2027-01-04T04:00:00+00:00",
+   "trouves": 2
   },
   "ES1": {
    "ok": true,
-   "programmes": 21150,
-   "jusqu_au": "2027-01-02T23:59:00+00:00",
-   "trouves": 0
+   "programmes": 21356,
+   "jusqu_au": "2027-01-03T23:59:00+00:00",
+   "trouves": 2
   },
   "NL1": {
    "ok": true,
@@ -179,9 +281,9 @@
   },
   "PT1": {
    "ok": true,
-   "programmes": 20043,
-   "jusqu_au": "2027-01-03T00:00:00+00:00",
-   "trouves": 8
+   "programmes": 20554,
+   "jusqu_au": "2027-01-03T23:58:00+00:00",
+   "trouves": 23
   },
   "PL1": {
    "ok": true,
@@ -209,15 +311,15 @@
   },
   "RO1": {
    "ok": true,
-   "programmes": 40013,
-   "jusqu_au": "2027-01-03T04:59:00+00:00",
-   "trouves": 12
+   "programmes": 42527,
+   "jusqu_au": "2027-01-04T04:59:00+00:00",
+   "trouves": 26
   },
   "RO2": {
    "ok": true,
-   "programmes": 15812,
-   "jusqu_au": "2027-01-03T21:55:00+00:00",
-   "trouves": 6
+   "programmes": 15853,
+   "jusqu_au": "2027-01-04T21:50:00+00:00",
+   "trouves": 15
   },
   "viva-russia.ru": {
    "ok": true,

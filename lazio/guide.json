@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T21:24:48+00:00",
+ "maj": "2027-01-01T03:38:21+00:00",
  "matchs": {
   "2027-01-02T14:00Z": {
    "domicile": "Fiorentina",
@@ -78,6 +78,13 @@
       "chaine": "SPORT TV2",
       "direct": false,
       "debut": "2027-01-02T23:00:00+00:00",
+      "titre": "Serie A - Fiorentina x Lazio",
+      "source": "PT1"
+     },
+     {
+      "chaine": "SPORT TV1",
+      "direct": false,
+      "debut": "2027-01-03T08:48:00+00:00",
       "titre": "Serie A - Fiorentina x Lazio",
       "source": "PT1"
      }
@@ -214,6 +221,20 @@
       "debut": "2027-01-02T23:00:00+00:00",
       "titre": "Serie A: Fiorentina-Lazio Etapa 17",
       "source": "RO1"
+     },
+     {
+      "chaine": "Prima Sport 3",
+      "direct": false,
+      "debut": "2027-01-03T09:00:00+00:00",
+      "titre": "Fiorentina – Lazio",
+      "source": "RO1"
+     },
+     {
+      "chaine": "Digi Sport 4",
+      "direct": false,
+      "debut": "2027-01-03T09:15:00+00:00",
+      "titre": "Serie A: Fiorentina-Lazio Etapa 17",
+      "source": "RO1"
      }
     ]
    },
@@ -278,9 +299,9 @@
   },
   "IT1": {
    "ok": true,
-   "programmes": 20746,
-   "jusqu_au": "2027-01-03T22:00:00+00:00",
-   "trouves": 7
+   "programmes": 20710,
+   "jusqu_au": "2027-01-04T22:55:00+00:00",
+   "trouves": 19
   },
   "DE1": {
    "ok": true,
@@ -290,15 +311,15 @@
   },
   "CH1": {
    "ok": true,
-   "programmes": 82434,
-   "jusqu_au": "2027-01-03T04:00:00+00:00",
-   "trouves": 1
+   "programmes": 82121,
+   "jusqu_au": "2027-01-04T04:00:00+00:00",
+   "trouves": 2
   },
   "ES1": {
    "ok": true,
-   "programmes": 21150,
-   "jusqu_au": "2027-01-02T23:59:00+00:00",
-   "trouves": 0
+   "programmes": 21356,
+   "jusqu_au": "2027-01-03T23:59:00+00:00",
+   "trouves": 2
   },
   "NL1": {
    "ok": true,
@@ -308,9 +329,9 @@
   },
   "PT1": {
    "ok": true,
-   "programmes": 20043,
-   "jusqu_au": "2027-01-03T00:00:00+00:00",
-   "trouves": 8
+   "programmes": 20554,
+   "jusqu_au": "2027-01-03T23:58:00+00:00",
+   "trouves": 23
   },
   "PL1": {
    "ok": true,
@@ -338,15 +359,15 @@
   },
   "RO1": {
    "ok": true,
-   "programmes": 40013,
-   "jusqu_au": "2027-01-03T04:59:00+00:00",
-   "trouves": 12
+   "programmes": 42527,
+   "jusqu_au": "2027-01-04T04:59:00+00:00",
+   "trouves": 26
   },
   "RO2": {
    "ok": true,
-   "programmes": 15812,
-   "jusqu_au": "2027-01-03T21:55:00+00:00",
-   "trouves": 6
+   "programmes": 15853,
+   "jusqu_au": "2027-01-04T21:50:00+00:00",
+   "trouves": 15
   },
   "viva-russia.ru": {
    "ok": true,
