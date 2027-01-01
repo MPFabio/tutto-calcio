@@ -25,6 +25,12 @@ Pas encore dans les grilles.
 
 Diffuseur habituel, non confirmé : France (DAZN) ; Italie (DAZN, Sky (alcune partite)) ; Russie (Match TV) ; Norvège (VG+) ; Danemark (TV 2 Sport) ; Suède (TV4) ; Suisse (DAZN, Sky Sport) ; Roumanie (Digi Sport, Prima Sport) ; Pays-Bas (Ziggo Sport) ; Pologne (Eleven Sports) ; Allemagne (DAZN) ; Espagne (DAZN) ; Portugal (Sport TV)
 
+## Lazio – Bologna (2027-01-16T17:00Z)
+
+Pas encore dans les grilles.
+
+Diffuseur habituel, non confirmé : France (DAZN) ; Italie (DAZN, Sky (alcune partite)) ; Russie (Match TV) ; Norvège (VG+) ; Danemark (TV 2 Sport) ; Suède (TV4) ; Suisse (DAZN, Sky Sport) ; Roumanie (Digi Sport, Prima Sport) ; Pays-Bas (Ziggo Sport) ; Pologne (Eleven Sports) ; Allemagne (DAZN) ; Espagne (DAZN) ; Portugal (Sport TV)
+
 ## Grilles
 
 | Grille | État | Jusqu'au |
@@ -36,9 +42,9 @@ Diffuseur habituel, non confirmé : France (DAZN) ; Italie (DAZN, Sky (alcune pa
 | ES1 | ok | 2027-01-03 |
 | NL1 | ok | 2027-01-05 |
 | PT1 | ok | 2027-01-03 |
-| PL1 | ok | 2027-01-05 |
+| PL1 | ok | 2027-01-06 |
 | DK1 | ok | 2027-01-05 |
-| NO1 | ok | 2027-01-03 |
+| NO1 | ok | 2027-01-04 |
 | SE1 | ok | 2027-01-05 |
 | RO1 | ok | 2027-01-04 |
 | RO2 | ok | 2027-01-04 |

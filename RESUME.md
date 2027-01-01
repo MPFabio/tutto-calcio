@@ -40,9 +40,9 @@ Diffuseur habituel, non confirmé : France (DAZN) ; Italie (DAZN, Sky (alcune pa
 | ES1 | ok | 2027-01-03 |
 | NL1 | ok | 2027-01-05 |
 | PT1 | ok | 2027-01-03 |
-| PL1 | ok | 2027-01-05 |
+| PL1 | ok | 2027-01-06 |
 | DK1 | ok | 2027-01-05 |
-| NO1 | ok | 2027-01-03 |
+| NO1 | ok | 2027-01-04 |
 | SE1 | ok | 2027-01-05 |
 | RO1 | ok | 2027-01-04 |
 | RO2 | ok | 2027-01-04 |

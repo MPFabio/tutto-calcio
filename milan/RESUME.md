@@ -17,9 +17,9 @@ Diffuseur habituel, non confirmé : France (DAZN) ; Norvège (VG+) ; Allemagne (
 
 ## Milan – Fiorentina (2027-01-05T19:45Z)
 
-Pas encore dans les grilles.
+- **Pologne** : Eleven Sports 1
 
-Diffuseur habituel, non confirmé : France (DAZN) ; Italie (DAZN, Sky (alcune partite)) ; Russie (Match TV) ; Norvège (VG+) ; Danemark (TV 2 Sport) ; Suède (TV4) ; Suisse (DAZN, Sky Sport) ; Roumanie (Digi Sport, Prima Sport) ; Pays-Bas (Ziggo Sport) ; Pologne (Eleven Sports) ; Allemagne (DAZN) ; Espagne (DAZN) ; Portugal (Sport TV)
+Diffuseur habituel, non confirmé : France (DAZN) ; Italie (DAZN, Sky (alcune partite)) ; Russie (Match TV) ; Norvège (VG+) ; Danemark (TV 2 Sport) ; Suède (TV4) ; Suisse (DAZN, Sky Sport) ; Roumanie (Digi Sport, Prima Sport) ; Pays-Bas (Ziggo Sport) ; Allemagne (DAZN) ; Espagne (DAZN) ; Portugal (Sport TV)
 
 ## Roma – Milan (2027-01-09T17:00Z)
 
@@ -44,9 +44,9 @@ Diffuseur habituel, non confirmé : France (DAZN) ; Italie (Mediaset) ; Suisse (
 | ES1 | ok | 2027-01-03 |
 | NL1 | ok | 2027-01-05 |
 | PT1 | ok | 2027-01-03 |
-| PL1 | ok | 2027-01-05 |
+| PL1 | ok | 2027-01-06 |
 | DK1 | ok | 2027-01-05 |
-| NO1 | ok | 2027-01-03 |
+| NO1 | ok | 2027-01-04 |
 | SE1 | ok | 2027-01-05 |
 | RO1 | ok | 2027-01-04 |
 | RO2 | ok | 2027-01-04 |
