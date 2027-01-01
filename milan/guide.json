@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T03:38:21+00:00",
+ "maj": "2027-01-01T09:44:43+00:00",
  "matchs": {
   "2027-01-02T19:45Z": {
    "domicile": "Monza",
@@ -48,6 +48,13 @@
       "debut": "2027-01-02T22:55:00+00:00",
       "titre": "Monza - Milan",
       "source": "IT1"
+     },
+     {
+      "chaine": "Sky Sport Calcio",
+      "direct": false,
+      "debut": "2027-01-03T00:00:00+00:00",
+      "titre": "Monza – Milan 2026 ┊ 165",
+      "source": "iptvx (tous pays)"
      },
      {
       "chaine": "Sky Sport Calcio",
@@ -145,6 +152,13 @@
       "source": "ES1"
      },
      {
+      "chaine": "M+ Vamos",
+      "direct": true,
+      "debut": "2027-01-02T19:35:00+00:00",
+      "titre": "Serie A Calcio (T26/27): Monza – Milan",
+      "source": "iptvx (tous pays)"
+     },
+     {
       "chaine": "DAZN 2",
       "direct": true,
       "debut": "2027-01-02T19:38:00+00:00",
@@ -173,6 +187,41 @@
       "debut": "2027-01-03T11:10:00+00:00",
       "titre": "Serie A Hoogtepunten Monza - AC Milan",
       "source": "NL1"
+     },
+     {
+      "chaine": "Ziggo Sport 1",
+      "direct": false,
+      "debut": "2027-01-04T06:15:00+00:00",
+      "titre": "Serie A Hoogtepunten Monza - AC Milan",
+      "source": "NL1"
+     },
+     {
+      "chaine": "Ziggo Sport 2",
+      "direct": false,
+      "debut": "2027-01-04T06:15:00+00:00",
+      "titre": "Serie A Hoogtepunten Monza - AC Milan",
+      "source": "NL1"
+     },
+     {
+      "chaine": "Ziggo Sport 1",
+      "direct": false,
+      "debut": "2027-01-04T09:45:00+00:00",
+      "titre": "Serie A Hoogtepunten Monza - AC Milan",
+      "source": "NL1"
+     },
+     {
+      "chaine": "Ziggo Sport 2",
+      "direct": false,
+      "debut": "2027-01-04T11:45:00+00:00",
+      "titre": "Serie A Hoogtepunten Monza - AC Milan",
+      "source": "NL1"
+     },
+     {
+      "chaine": "Ziggo Sport 2",
+      "direct": false,
+      "debut": "2027-01-04T14:35:00+00:00",
+      "titre": "Serie A Hoogtepunten Monza - AC Milan",
+      "source": "NL1"
      }
     ],
     "Portugal": [
@@ -184,11 +233,25 @@
       "source": "PT1"
      },
      {
+      "chaine": "Sport TV 1",
+      "direct": false,
+      "debut": "2027-01-02T22:54:00+00:00",
+      "titre": "Monza – AC Milan. Serie A",
+      "source": "iptvx (tous pays)"
+     },
+     {
       "chaine": "SPORT TV1",
       "direct": false,
       "debut": "2027-01-02T23:28:00+00:00",
       "titre": "Serie A - Monza x Milan",
       "source": "PT1"
+     },
+     {
+      "chaine": "Sport TV+",
+      "direct": false,
+      "debut": "2027-01-02T23:46:00+00:00",
+      "titre": "Monza – AC Milan. Serie A",
+      "source": "iptvx (tous pays)"
      },
      {
       "chaine": "SPORT TV+",
@@ -312,6 +375,20 @@
       "debut": "2027-01-03T05:55:00+00:00",
       "titre": "Serie A: Monza-AC Milan",
       "source": "DK1"
+     },
+     {
+      "chaine": "TV 2 Sport X",
+      "direct": false,
+      "debut": "2027-01-04T14:35:00+00:00",
+      "titre": "Serie A: Monza-AC Milan",
+      "source": "DK1"
+     },
+     {
+      "chaine": "TV 2 Sport X",
+      "direct": false,
+      "debut": "2027-01-04T15:25:00+00:00",
+      "titre": "Serie A: Monza-AC Milan",
+      "source": "DK1"
      }
     ],
     "Suède": [
@@ -345,11 +422,19 @@
       "titre": "Monza – Milan",
       "source": "RO1"
      }
+    ],
+    "Russie": [
+     {
+      "chaine": "Матч! Футбол 1",
+      "direct": true,
+      "debut": "2027-01-02T19:40:00+00:00",
+      "titre": "⋗ Италия. Монца – Милан",
+      "source": "iptvx (tous pays)"
+     }
     ]
    },
    "habituel": {
     "France": "DAZN",
-    "Russie": "Match TV",
     "Norvège": "VG+",
     "Allemagne": "DAZN"
    }
@@ -424,8 +509,8 @@
   },
   "DE1": {
    "ok": true,
-   "programmes": 25750,
-   "jusqu_au": "2027-01-04T23:40:00+00:00",
+   "programmes": 21167,
+   "jusqu_au": "2027-01-05T05:45:00+00:00",
    "trouves": 0
   },
   "CH1": {
@@ -442,9 +527,9 @@
   },
   "NL1": {
    "ok": true,
-   "programmes": 22087,
-   "jusqu_au": "2027-01-04T03:00:00+00:00",
-   "trouves": 7
+   "programmes": 22272,
+   "jusqu_au": "2027-01-05T03:03:00+00:00",
+   "trouves": 17
   },
   "PT1": {
    "ok": true,
@@ -460,9 +545,9 @@
   },
   "DK1": {
    "ok": true,
-   "programmes": 12721,
-   "jusqu_au": "2027-01-04T04:58:00+00:00",
-   "trouves": 12
+   "programmes": 12936,
+   "jusqu_au": "2027-01-05T04:58:00+00:00",
+   "trouves": 16
   },
   "NO1": {
    "ok": true,
@@ -472,8 +557,8 @@
   },
   "SE1": {
    "ok": true,
-   "programmes": 12717,
-   "jusqu_au": "2027-01-04T05:59:00+00:00",
+   "programmes": 12866,
+   "jusqu_au": "2027-01-05T05:59:00+00:00",
    "trouves": 3
   },
   "RO1": {
@@ -496,9 +581,9 @@
   },
   "iptvx (tous pays)": {
    "ok": true,
-   "programmes": 273530,
-   "jusqu_au": "2027-01-02T06:59:00+00:00",
-   "trouves": 0
+   "programmes": 271007,
+   "jusqu_au": "2027-01-03T06:59:00+00:00",
+   "trouves": 38
   }
  }
 }

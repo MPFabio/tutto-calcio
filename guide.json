@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T03:38:21+00:00",
+ "maj": "2027-01-01T09:44:43+00:00",
  "matchs": {
   "2027-01-03T11:30Z": {
    "domicile": "Inter",
@@ -30,6 +30,41 @@
       "direct": true,
       "debut": "2027-01-03T11:25:00+00:00",
       "titre": "Serie A Internazionale - Sassuolo",
+      "source": "NL1"
+     },
+     {
+      "chaine": "Ziggo Sport 1",
+      "direct": false,
+      "debut": "2027-01-04T07:30:00+00:00",
+      "titre": "Serie A Hoogtepunten Internazionale - Sassuolo",
+      "source": "NL1"
+     },
+     {
+      "chaine": "Ziggo Sport 2",
+      "direct": false,
+      "debut": "2027-01-04T07:35:00+00:00",
+      "titre": "Serie A Hoogtepunten Internazionale - Sassuolo",
+      "source": "NL1"
+     },
+     {
+      "chaine": "Ziggo Sport 1",
+      "direct": false,
+      "debut": "2027-01-04T11:00:00+00:00",
+      "titre": "Serie A Hoogtepunten Internazionale - Sassuolo",
+      "source": "NL1"
+     },
+     {
+      "chaine": "Ziggo Sport 2",
+      "direct": false,
+      "debut": "2027-01-04T12:45:00+00:00",
+      "titre": "Serie A Hoogtepunten Internazionale - Sassuolo",
+      "source": "NL1"
+     },
+     {
+      "chaine": "Ziggo Sport 2",
+      "direct": false,
+      "debut": "2027-01-04T15:35:00+00:00",
+      "titre": "Serie A Hoogtepunten Internazionale - Sassuolo",
       "source": "NL1"
      }
     ],
@@ -257,8 +292,8 @@
   },
   "DE1": {
    "ok": true,
-   "programmes": 25750,
-   "jusqu_au": "2027-01-04T23:40:00+00:00",
+   "programmes": 21167,
+   "jusqu_au": "2027-01-05T05:45:00+00:00",
    "trouves": 0
   },
   "CH1": {
@@ -275,9 +310,9 @@
   },
   "NL1": {
    "ok": true,
-   "programmes": 22087,
-   "jusqu_au": "2027-01-04T03:00:00+00:00",
-   "trouves": 7
+   "programmes": 22272,
+   "jusqu_au": "2027-01-05T03:03:00+00:00",
+   "trouves": 17
   },
   "PT1": {
    "ok": true,
@@ -293,9 +328,9 @@
   },
   "DK1": {
    "ok": true,
-   "programmes": 12721,
-   "jusqu_au": "2027-01-04T04:58:00+00:00",
-   "trouves": 12
+   "programmes": 12936,
+   "jusqu_au": "2027-01-05T04:58:00+00:00",
+   "trouves": 16
   },
   "NO1": {
    "ok": true,
@@ -305,8 +340,8 @@
   },
   "SE1": {
    "ok": true,
-   "programmes": 12717,
-   "jusqu_au": "2027-01-04T05:59:00+00:00",
+   "programmes": 12866,
+   "jusqu_au": "2027-01-05T05:59:00+00:00",
    "trouves": 3
   },
   "RO1": {
@@ -329,9 +364,9 @@
   },
   "iptvx (tous pays)": {
    "ok": true,
-   "programmes": 273530,
-   "jusqu_au": "2027-01-02T06:59:00+00:00",
-   "trouves": 0
+   "programmes": 271007,
+   "jusqu_au": "2027-01-03T06:59:00+00:00",
+   "trouves": 38
   }
  }
 }

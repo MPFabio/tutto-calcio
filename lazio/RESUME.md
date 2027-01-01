@@ -8,9 +8,10 @@
 - **Pologne** : Eleven Sports 2
 - **Portugal** : SPORT TV1
 - **Roumanie** : Prima Sport 1
+- **Russie** : Матч! Футбол 1
 - **Suède** : TV4 Fotboll
 
-Diffuseur habituel, non confirmé : France (DAZN) ; Russie (Match TV) ; Norvège (VG+) ; Suisse (DAZN, Sky Sport) ; Allemagne (DAZN) ; Espagne (DAZN)
+Diffuseur habituel, non confirmé : France (DAZN) ; Norvège (VG+) ; Suisse (DAZN, Sky Sport) ; Allemagne (DAZN) ; Espagne (DAZN)
 
 ## Lazio – Inter (2027-01-06T19:45Z)
 
@@ -30,16 +31,16 @@ Diffuseur habituel, non confirmé : France (DAZN) ; Italie (DAZN, Sky (alcune pa
 |---|---|---|
 | FR1 | ok | 2027-01-03 |
 | IT1 | ok | 2027-01-04 |
-| DE1 | ok | 2027-01-04 |
+| DE1 | ok | 2027-01-05 |
 | CH1 | ok | 2027-01-04 |
 | ES1 | ok | 2027-01-03 |
-| NL1 | ok | 2027-01-04 |
+| NL1 | ok | 2027-01-05 |
 | PT1 | ok | 2027-01-03 |
 | PL1 | ok | 2027-01-05 |
-| DK1 | ok | 2027-01-04 |
+| DK1 | ok | 2027-01-05 |
 | NO1 | ok | 2027-01-03 |
-| SE1 | ok | 2027-01-04 |
+| SE1 | ok | 2027-01-05 |
 | RO1 | ok | 2027-01-04 |
 | RO2 | ok | 2027-01-04 |
 | viva-russia.ru | ok | 2027-01-10 |
-| iptvx (tous pays) | ok | 2027-01-02 |
+| iptvx (tous pays) | ok | 2027-01-03 |

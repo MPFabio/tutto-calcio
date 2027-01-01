@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T03:38:21+00:00",
+ "maj": "2027-01-01T09:44:43+00:00",
  "matchs": {
   "2027-01-02T14:00Z": {
    "domicile": "Fiorentina",
@@ -47,11 +47,32 @@
       "source": "PT1"
      },
      {
+      "chaine": "Sport TV+",
+      "direct": false,
+      "debut": "2027-01-02T15:59:00+00:00",
+      "titre": "Fiorentina – Lazio. Serie A",
+      "source": "iptvx (tous pays)"
+     },
+     {
       "chaine": "SPORT TV+",
       "direct": false,
       "debut": "2027-01-02T16:28:00+00:00",
       "titre": "Serie A - Fiorentina x Lazio",
       "source": "PT1"
+     },
+     {
+      "chaine": "Sport TV+",
+      "direct": false,
+      "debut": "2027-01-02T17:36:00+00:00",
+      "titre": "Fiorentina – Lazio. Serie A",
+      "source": "iptvx (tous pays)"
+     },
+     {
+      "chaine": "Sport TV 2",
+      "direct": false,
+      "debut": "2027-01-02T17:58:00+00:00",
+      "titre": "Fiorentina – Lazio. Serie A",
+      "source": "iptvx (tous pays)"
      },
      {
       "chaine": "SPORT TV2",
@@ -68,11 +89,25 @@
       "source": "PT1"
      },
      {
+      "chaine": "Sport TV 1",
+      "direct": false,
+      "debut": "2027-01-02T18:30:00+00:00",
+      "titre": "Fiorentina – Lazio. Serie A",
+      "source": "iptvx (tous pays)"
+     },
+     {
       "chaine": "SPORT TV1",
       "direct": false,
       "debut": "2027-01-02T18:59:00+00:00",
       "titre": "Serie A - Fiorentina x Lazio",
       "source": "PT1"
+     },
+     {
+      "chaine": "Sport TV 2",
+      "direct": false,
+      "debut": "2027-01-02T22:51:00+00:00",
+      "titre": "Fiorentina – Lazio. Serie A",
+      "source": "iptvx (tous pays)"
      },
      {
       "chaine": "SPORT TV2",
@@ -182,6 +217,20 @@
       "debut": "2027-01-03T01:45:00+00:00",
       "titre": "Fodbold: Serie A - Kampe Fiorentina-Lazio",
       "source": "NO1"
+     },
+     {
+      "chaine": "TV 2 Sport X",
+      "direct": false,
+      "debut": "2027-01-04T16:20:00+00:00",
+      "titre": "Serie A: Fiorentina-Lazio",
+      "source": "DK1"
+     },
+     {
+      "chaine": "TV 2 Sport X",
+      "direct": false,
+      "debut": "2027-01-04T17:10:00+00:00",
+      "titre": "Serie A: Fiorentina-Lazio",
+      "source": "DK1"
      }
     ],
     "Suède": [
@@ -236,11 +285,26 @@
       "titre": "Serie A: Fiorentina-Lazio Etapa 17",
       "source": "RO1"
      }
+    ],
+    "Russie": [
+     {
+      "chaine": "Матч! Футбол 1",
+      "direct": true,
+      "debut": "2027-01-02T13:55:00+00:00",
+      "titre": "⋗ Италия. Фиорентина – Лацио",
+      "source": "iptvx (tous pays)"
+     },
+     {
+      "chaine": "Матч! Футбол 1",
+      "direct": false,
+      "debut": "2027-01-03T05:25:00+00:00",
+      "titre": "Италия. Фиорентина – Лацио",
+      "source": "iptvx (tous pays)"
+     }
     ]
    },
    "habituel": {
     "France": "DAZN",
-    "Russie": "Match TV",
     "Norvège": "VG+",
     "Suisse": "DAZN, Sky Sport",
     "Allemagne": "DAZN",
@@ -305,8 +369,8 @@
   },
   "DE1": {
    "ok": true,
-   "programmes": 25750,
-   "jusqu_au": "2027-01-04T23:40:00+00:00",
+   "programmes": 21167,
+   "jusqu_au": "2027-01-05T05:45:00+00:00",
    "trouves": 0
   },
   "CH1": {
@@ -323,9 +387,9 @@
   },
   "NL1": {
    "ok": true,
-   "programmes": 22087,
-   "jusqu_au": "2027-01-04T03:00:00+00:00",
-   "trouves": 7
+   "programmes": 22272,
+   "jusqu_au": "2027-01-05T03:03:00+00:00",
+   "trouves": 17
   },
   "PT1": {
    "ok": true,
@@ -341,9 +405,9 @@
   },
   "DK1": {
    "ok": true,
-   "programmes": 12721,
-   "jusqu_au": "2027-01-04T04:58:00+00:00",
-   "trouves": 12
+   "programmes": 12936,
+   "jusqu_au": "2027-01-05T04:58:00+00:00",
+   "trouves": 16
   },
   "NO1": {
    "ok": true,
@@ -353,8 +417,8 @@
   },
   "SE1": {
    "ok": true,
-   "programmes": 12717,
-   "jusqu_au": "2027-01-04T05:59:00+00:00",
+   "programmes": 12866,
+   "jusqu_au": "2027-01-05T05:59:00+00:00",
    "trouves": 3
   },
   "RO1": {
@@ -377,9 +441,9 @@
   },
   "iptvx (tous pays)": {
    "ok": true,
-   "programmes": 273530,
-   "jusqu_au": "2027-01-02T06:59:00+00:00",
-   "trouves": 0
+   "programmes": 271007,
+   "jusqu_au": "2027-01-03T06:59:00+00:00",
+   "trouves": 38
   }
  }
 }
