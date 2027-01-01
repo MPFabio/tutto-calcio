@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T09:44:43+00:00",
+ "maj": "2027-01-01T13:42:17+00:00",
  "matchs": {
   "2027-01-02T19:45Z": {
    "domicile": "Monza",
@@ -48,13 +48,6 @@
       "debut": "2027-01-02T22:55:00+00:00",
       "titre": "Monza - Milan",
       "source": "IT1"
-     },
-     {
-      "chaine": "Sky Sport Calcio",
-      "direct": false,
-      "debut": "2027-01-03T00:00:00+00:00",
-      "titre": "Monza – Milan 2026 ┊ 165",
-      "source": "iptvx (tous pays)"
      },
      {
       "chaine": "Sky Sport Calcio",
@@ -233,13 +226,6 @@
       "source": "PT1"
      },
      {
-      "chaine": "Sport TV 1",
-      "direct": false,
-      "debut": "2027-01-02T22:54:00+00:00",
-      "titre": "Monza – AC Milan. Serie A",
-      "source": "iptvx (tous pays)"
-     },
-     {
       "chaine": "SPORT TV1",
       "direct": false,
       "debut": "2027-01-02T23:28:00+00:00",
@@ -249,7 +235,7 @@
      {
       "chaine": "Sport TV+",
       "direct": false,
-      "debut": "2027-01-02T23:46:00+00:00",
+      "debut": "2027-01-03T00:30:00+00:00",
       "titre": "Monza – AC Milan. Serie A",
       "source": "iptvx (tous pays)"
      },
@@ -581,7 +567,7 @@
   },
   "iptvx (tous pays)": {
    "ok": true,
-   "programmes": 271007,
+   "programmes": 274576,
    "jusqu_au": "2027-01-03T06:59:00+00:00",
    "trouves": 38
   }

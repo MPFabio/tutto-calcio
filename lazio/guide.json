@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T09:44:43+00:00",
+ "maj": "2027-01-01T13:42:17+00:00",
  "matchs": {
   "2027-01-02T14:00Z": {
    "domicile": "Fiorentina",
@@ -47,25 +47,11 @@
       "source": "PT1"
      },
      {
-      "chaine": "Sport TV+",
-      "direct": false,
-      "debut": "2027-01-02T15:59:00+00:00",
-      "titre": "Fiorentina – Lazio. Serie A",
-      "source": "iptvx (tous pays)"
-     },
-     {
       "chaine": "SPORT TV+",
       "direct": false,
       "debut": "2027-01-02T16:28:00+00:00",
       "titre": "Serie A - Fiorentina x Lazio",
       "source": "PT1"
-     },
-     {
-      "chaine": "Sport TV+",
-      "direct": false,
-      "debut": "2027-01-02T17:36:00+00:00",
-      "titre": "Fiorentina – Lazio. Serie A",
-      "source": "iptvx (tous pays)"
      },
      {
       "chaine": "Sport TV 2",
@@ -82,6 +68,13 @@
       "source": "PT1"
      },
      {
+      "chaine": "Sport TV+",
+      "direct": false,
+      "debut": "2027-01-02T18:12:00+00:00",
+      "titre": "Fiorentina – Lazio. Serie A",
+      "source": "iptvx (tous pays)"
+     },
+     {
       "chaine": "SPORT TV+",
       "direct": false,
       "debut": "2027-01-02T18:13:00+00:00",
@@ -91,7 +84,7 @@
      {
       "chaine": "Sport TV 1",
       "direct": false,
-      "debut": "2027-01-02T18:30:00+00:00",
+      "debut": "2027-01-02T18:58:00+00:00",
       "titre": "Fiorentina – Lazio. Serie A",
       "source": "iptvx (tous pays)"
      },
@@ -105,7 +98,7 @@
      {
       "chaine": "Sport TV 2",
       "direct": false,
-      "debut": "2027-01-02T22:51:00+00:00",
+      "debut": "2027-01-02T22:59:00+00:00",
       "titre": "Fiorentina – Lazio. Serie A",
       "source": "iptvx (tous pays)"
      },
@@ -441,7 +434,7 @@
   },
   "iptvx (tous pays)": {
    "ok": true,
-   "programmes": 271007,
+   "programmes": 274576,
    "jusqu_au": "2027-01-03T06:59:00+00:00",
    "trouves": 38
   }
