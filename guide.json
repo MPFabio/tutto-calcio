@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T21:42:06+00:00",
+ "maj": "2027-01-02T03:43:11+00:00",
  "matchs": {
   "2027-01-03T11:30Z": {
    "domicile": "Inter",
@@ -10,7 +10,14 @@
      {
       "chaine": "DAZN 1",
       "direct": true,
-      "debut": "2027-01-03T11:30:00+00:00",
+      "debut": "2027-01-03T10:45:00+00:00",
+      "titre": "Inter - Sassuolo",
+      "source": "IT1"
+     },
+     {
+      "chaine": "DAZN 1",
+      "direct": false,
+      "debut": "2027-01-04T14:26:00+00:00",
       "titre": "Inter - Sassuolo",
       "source": "IT1"
      }
@@ -117,6 +124,27 @@
       "debut": "2027-01-03T23:29:00+00:00",
       "titre": "Serie A - Inter Milão x Sassuolo",
       "source": "PT1"
+     },
+     {
+      "chaine": "SPORT TV+",
+      "direct": false,
+      "debut": "2027-01-04T10:55:00+00:00",
+      "titre": "Serie A - Inter Milão x Sassuolo",
+      "source": "PT1"
+     },
+     {
+      "chaine": "SPORT TV1",
+      "direct": false,
+      "debut": "2027-01-04T13:14:00+00:00",
+      "titre": "Serie A - Inter Milão x Sassuolo",
+      "source": "PT1"
+     },
+     {
+      "chaine": "SPORT TV2",
+      "direct": false,
+      "debut": "2027-01-04T17:14:00+00:00",
+      "titre": "Serie A - Inter Milão x Sassuolo",
+      "source": "PT1"
      }
     ],
     "Pologne": [
@@ -191,15 +219,22 @@
       "chaine": "Prima Sport 2",
       "direct": false,
       "debut": "2027-01-04T11:30:00+00:00",
-      "titre": "SERIE A",
-      "source": "RO2"
+      "titre": "Inter – Sassuolo",
+      "source": "RO1"
+     },
+     {
+      "chaine": "Digi Sport 4",
+      "direct": false,
+      "debut": "2027-01-04T14:15:00+00:00",
+      "titre": "Serie A: Inter-Sassuolo Etapa 17",
+      "source": "RO1"
      },
      {
       "chaine": "Prima Sport 2",
       "direct": false,
       "debut": "2027-01-04T21:45:00+00:00",
-      "titre": "SERIE A",
-      "source": "RO2"
+      "titre": "Inter – Sassuolo",
+      "source": "RO1"
      }
     ]
    },
@@ -280,15 +315,15 @@
  "sources": {
   "FR1": {
    "ok": true,
-   "programmes": 49071,
-   "jusqu_au": "2027-01-03T03:57:00+00:00",
+   "programmes": 66731,
+   "jusqu_au": "2027-01-05T22:50:00+00:00",
    "trouves": 0
   },
   "IT1": {
    "ok": true,
-   "programmes": 20710,
-   "jusqu_au": "2027-01-04T22:55:00+00:00",
-   "trouves": 19
+   "programmes": 20649,
+   "jusqu_au": "2027-01-05T04:45:00+00:00",
+   "trouves": 28
   },
   "DE1": {
    "ok": true,
@@ -298,14 +333,14 @@
   },
   "CH1": {
    "ok": true,
-   "programmes": 82121,
-   "jusqu_au": "2027-01-04T04:00:00+00:00",
+   "programmes": 82857,
+   "jusqu_au": "2027-01-05T04:00:00+00:00",
    "trouves": 2
   },
   "ES1": {
    "ok": true,
-   "programmes": 21356,
-   "jusqu_au": "2027-01-03T23:59:00+00:00",
+   "programmes": 21182,
+   "jusqu_au": "2027-01-04T23:58:00+00:00",
    "trouves": 2
   },
   "NL1": {
@@ -316,9 +351,9 @@
   },
   "PT1": {
    "ok": true,
-   "programmes": 20554,
-   "jusqu_au": "2027-01-03T23:58:00+00:00",
-   "trouves": 23
+   "programmes": 20499,
+   "jusqu_au": "2027-01-04T23:59:00+00:00",
+   "trouves": 26
   },
   "PL1": {
    "ok": true,
@@ -346,15 +381,15 @@
   },
   "RO1": {
    "ok": true,
-   "programmes": 42527,
-   "jusqu_au": "2027-01-04T04:59:00+00:00",
-   "trouves": 26
+   "programmes": 42059,
+   "jusqu_au": "2027-01-05T04:59:00+00:00",
+   "trouves": 34
   },
   "RO2": {
    "ok": true,
-   "programmes": 15853,
-   "jusqu_au": "2027-01-04T21:50:00+00:00",
-   "trouves": 15
+   "programmes": 15837,
+   "jusqu_au": "2027-01-05T21:55:00+00:00",
+   "trouves": 18
   },
   "viva-russia.ru": {
    "ok": true,
